@@ -1,0 +1,1 @@
+# Quotex-AI---Scanner
